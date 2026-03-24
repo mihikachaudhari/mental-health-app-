@@ -1,0 +1,44 @@
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.quote-container {
+  background-color: #dff9fb;
+  padding: 20px;
+  border-radius: 15px;
+  margin: 20px 0;
+}
+
+.quote-text {
+  font-style: italic;
+  font-size: 18px;
+}
+
+.quote-author {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #636e72;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.card {
+  width: 200px;
+  padding: 20px;
+  border-radius: 15px;
+  background-color: #fff;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.emoji {
+  font-size: 40px;
+}
